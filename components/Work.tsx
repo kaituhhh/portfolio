@@ -11,18 +11,20 @@ import { useRef, useState, useCallback } from "react";
 // thumbnail: place images in /public/thumbnails/
 // roles:     one or more strings shown beneath the title
 // ─────────────────────────────────────────────────────────────────────────────
+const CDN = "https://pub-9d0f6ef6a78647e99092f318281bfc9d.r2.dev";
+
 const projects = [
   {
     title: "Slayyyter - OLD TECHNOLOGY (Official Video)",
     roles: ["DP", "Editor"],
-    video: "/videos/OLDTECH_FINAL_H264.mp4",
-    thumbnail: "/thumbnails/OLDTECH_FINAL_H264.jpg",
+    video: `${CDN}/OLDTECH_FINAL_H264.mp4`,
+    thumbnail: `${CDN}/thumbnails/OLDTECH_FINAL_H264.jpg`,
   },
   {
     title: "Slayyyter - DANCE... (TEA$ER)",
     roles: ["Editor", "Second Shooter"],
-    video: "/videos/DANCE...TEA$ER_HORIZONTAL.mp4",
-    thumbnail: "/thumbnails/DANCE...TEA$ER_HORIZONTAL.jpg",
+    video: `${CDN}/DANCE...TEA%24ER_HORIZONTAL.mp4`,
+    thumbnail: `${CDN}/thumbnails/DANCE...TEA%24ER_HORIZONTAL.jpg`,
   },
 ];
 
