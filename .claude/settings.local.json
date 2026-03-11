@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias=\"@/*\" --yes)",
+      "Bash(NODE=\"/Users/kaitlynmuro/Library/Application Support/com.raycast.macos/NodeJS/runtime/22.14.0/bin/node\")",
+      "Bash(NPM=\"/Users/kaitlynmuro/Library/Application Support/com.raycast.macos/NodeJS/runtime/22.14.0/bin/npm\")",
+      "Bash(NPX=\"/Users/kaitlynmuro/Library/Application Support/com.raycast.macos/NodeJS/runtime/22.14.0/bin/npx\")",
+      "Bash(\"$NODE\" --version)",
+      "Bash(\"$NPM\" --version)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm install:*)",
+      "Bash(ls /Users/kaitlynmuro/Documents/portfolio/next.config*)"
+    ]
+  }
+}
